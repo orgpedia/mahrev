@@ -3,17 +3,17 @@
 <!-- issues -->
 ## Issues
 
-Over 13,776 files (written by `docflow export`).
+Over 13,780 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
 | text | `core:text_left` | info | 615 | 4.5% | 2,073 |
 | text | `unipdf:unconverted_char` | warning | 5 | 0.0% | 1,216 |
-| text | `unipdf:no_converter` | warning | 662 | 4.8% | 904 |
-| text | `core:text_by_ocr` | info | 214 | 1.6% | 725 |
+| text | `unipdf:no_converter` | warning | 663 | 4.8% | 906 |
+| text | `core:text_by_ocr` | info | 215 | 1.6% | 727 |
 | text | `core:text_unread` | warning | 81 | 0.6% | 89 |
 | text | `core:text_broken_reph` | warning | 27 | 0.2% | 63 |
-| text_check | `core:text_suspect` | info | 1,437 | 10.4% | 1,995 |
+| text_check | `core:text_suspect` | info | 1,438 | 10.4% | 1,997 |
 | text_check | `core:text_suspect` | warning | 533 | 3.9% | 1,063 |
 | turned | `core:page_turned` | warning | 2 | 0.0% | 2 |
 | ink | `core:page_unread` | warning | 58 | 0.4% | 60 |
@@ -32,7 +32,7 @@ Over 13,776 files (written by `docflow export`).
 | block_check | `core:block_unfinished` | info | 2,237 | 16.2% | 7,915 |
 | block_check | `core:table_review` | info | 1,984 | 14.4% | 4,143 |
 | block_check | `core:lines_run_together` | info | 151 | 1.1% | 166 |
-| main_text | `core:split_disagrees` | info | 1,344 | 9.8% | 1,344 |
+| main_text | `core:split_disagrees` | info | 1,345 | 9.8% | 1,345 |
 | personal | `core:personal_review` | warning | 33 | 0.2% | 33 |
 | text_grade | `core:text_garbled` | warning | 41 | 0.3% | 228 |
 <!-- /issues -->
